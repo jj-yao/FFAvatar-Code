@@ -28,9 +28,12 @@ FFAvatar is a feed-forward framework for reconstructing high-quality and animata
 ## Citation
 
 ```bibtex
-@inproceedings{yao2026ffavatar,
-  title     = {FFAvatar: Feed-Forward 4D Head Avatar Reconstruction from Sparse Portrait Images},
-  author    = {Yao, Jianjiang and others},
-  booktitle = {European Conference on Computer Vision},
-  year      = {2026}
+@misc{yao2026ffavatar,
+  title         = {FFAvatar: Feed-Forward 4D Head Avatar Reconstruction from Sparse Portrait Images},
+  author        = {Jianjiang Yao and Ke Xian and Renxiang Dai and Robert Caiming Qiu},
+  year          = {2026},
+  eprint        = {2606.30347},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  doi           = {10.48550/arXiv.2606.30347}
 }
