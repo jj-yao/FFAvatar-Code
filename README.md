@@ -35,5 +35,6 @@ FFAvatar is a feed-forward framework for reconstructing high-quality and animata
   eprint        = {2606.30347},
   archivePrefix = {arXiv},
   primaryClass  = {cs.CV},
-  doi           = {10.48550/arXiv.2606.30347}
+  doi           = {10.48550/arXiv.2606.30347},
+  url           = {https://arxiv.org/abs/2606.30347}
 }
